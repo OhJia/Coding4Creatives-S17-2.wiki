@@ -5,7 +5,7 @@ Sign ups
 Technical
 * Finish the **Intro to HTML** and **Intro to CSS** sections of [Khan Academy Tutorial](https://www.khanacademy.org/computing/computer-programming/html-css).
 * Using what you learned in these section, create a simple HTML file to introduce yourself. And experiment with styling the page with fonts and colors using CSS. Save your HTML and CSS files and drop them into your folder in the class Google Drive [here](https://drive.google.com/drive/u/1/folders/0B7dGfgUMgFffV2dFbWpzbmU3R1E)
-* Email me (hello@fromjia.com) the answer to this question: 
+* Email me (hello@fromjia.com) the answer to this question: What is the difference between a server and a client?
 
 Read / watch
 * Read and watch the following. Come to the next class with questions, something that you agree/disagree with or were surprised by.
