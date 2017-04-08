@@ -1,6 +1,10 @@
 Sign ups
 * Sign up for a [free Github account](https://github.com). Then star this [class repository](https://github.com/OhJia/Coding4Creatives-S17-2).
 * [Subscribe to the Google Group](https://groups.google.com/forum/#!forum/coding4creatives).
+* _If you missed the first class, be sure you have the following installed. Also go over [week 1 slides](https://docs.google.com/presentation/d/1lc33-2b66xFgAQoRtpRSjNM80RR8YdKEFX5wXKjnN6M)_
+  * Download [Sublime Text 2](https://sublimetext.com/2) for OSX 
+  * Install [Node.js](https://nodejs.org/en/) (v6.10.2)
+  * Install [http-server](https://github.com/processing/p5.js/wiki/Local-server)
 
 Technical
 * Finish the **Intro to HTML** and **Intro to CSS** sections of [Khan Academy Tutorial](https://www.khanacademy.org/computing/computer-programming/html-css).
