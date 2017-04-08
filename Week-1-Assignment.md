@@ -1,3 +1,4 @@
+### Assignments
 Sign ups
 * Sign up for a [free Github account](https://github.com). Then star this [class repository](https://github.com/OhJia/Coding4Creatives-S17-2).
 * [Subscribe to the Google Group](https://groups.google.com/forum/#!forum/coding4creatives).
@@ -18,5 +19,5 @@ Read / watch
   * [From traditional to digital - the modern creative director](http://thebitchwhocodes.com/2013/10/18/from-traditional-to-digital-the-modern-creative-director/)
   * [Hackers and Painters](http://www.paulgraham.com/hp.html) by Paul Graham
 
-Resources 
+### Resources 
   * [Basic unix commands](https://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - Briefly go over. We'll be using the command line for pushing files to Github and running simpleHTTPserver in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
