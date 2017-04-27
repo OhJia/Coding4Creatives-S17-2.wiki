@@ -11,6 +11,8 @@ I will be adding to this list throughout the class. Let me know if you'd like to
   * [r/CreativeCoding](https://www.reddit.com/r/creativecoding/)
   * [Chrome Experiments](https://www.chromeexperiments.com/) 
 
+**Projects**
+  * [Generative Typography](http://generativetypography.com/)
 
 ## Technical Resources
 
