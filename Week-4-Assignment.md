@@ -11,7 +11,7 @@ Coding:
     * Create a sketch using shapes and colors (stroke, fill, color, background, transparency)
     * Create your own variables
     * Experiment with variables `mouseX` and `mouseY`, and function `mousePressed()` 
-  * Save all of your HTML and CSS files in a new folder, and drop the folder into [Google Drive](https://drive.google.com/drive/u/1/folders/0B7dGfgUMgFffN2ZVVlpZVkYzTGM). 
+  * Save all of your files (HTML, CSS, JS) in a new folder, and drop the folder into [Google Drive](https://drive.google.com/drive/u/1/folders/0B7dGfgUMgFffN2ZVVlpZVkYzTGM). 
 
 ## Resources
 * [p5.js getting started](http://p5js.org/get-started/)
