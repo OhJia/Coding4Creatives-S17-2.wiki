@@ -1,0 +1,13 @@
+## Assignment
+
+Complete the following p5 videos
+  * [2.1](https://www.youtube.com/watch?v=RnS0YNuLfQQ&index=5&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), [2.2](https://www.youtube.com/watch?v=Bn_B3T_Vbxs&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=6), [2.3](https://www.youtube.com/watch?v=-e5h4IGKZRY&index=7&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), [3.1](https://www.youtube.com/watch?v=1Osb_iGDdjk&index=10&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), [3.2](https://www.youtube.com/watch?v=LO3Awjn_gyU&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=11)
+
+Coding:
+  * Design and build your version of the bouncing ball sketch. ([bouncing ball example](https://ohjia.github.io/Coding-for-creatives-class/Week%205/)) Make it interesting! Present your sketch next week. 
+  * Save all of your files (HTML, CSS, JS) in a new folder, and drop the folder into [Google Drive](https://drive.google.com/drive/u/0/folders/0B7dGfgUMgFffc0VFOEZxYjloTFk). 
+
+## Resources
+* [p5.js getting started](http://p5js.org/get-started/)
+* [p5.js references](http://p5js.org/reference/)
+* [p5.js set up example code](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_p5)
