@@ -9,7 +9,7 @@ Coding:
 
 ## Resources
 * [Using http-server]
-  * go to folder (with HTML/CSS/JS files) in terminal: `cd drag/your/folder/here`
+  * go to folder (with HTML/CSS/JS files) in terminal: `cd drag_your_folder_here`
   * run server: `http-server`
   * stop server: control + c (_not command + c_)
   * restart server: `http-server`
