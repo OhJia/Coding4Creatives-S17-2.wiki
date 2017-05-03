@@ -8,6 +8,10 @@ Coding:
   * Save all of your files (HTML, CSS, JS) in a new folder, and drop the folder into [Google Drive](https://drive.google.com/drive/u/0/folders/0B7dGfgUMgFffc0VFOEZxYjloTFk). 
 
 ## Resources
-* [p5.js getting started](http://p5js.org/get-started/)
+* [Using http-server]
+  * go to folder w/HTML/CSS/JS code in your terminal: `cd _drag_your_folder_here_`
 * [p5.js references](http://p5js.org/reference/)
 * [p5.js set up example code](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_p5)
+* [p5.js mobile web examples](https://github.com/OhJia/p5MobileWebExample-master)
+  * Go to (https://ohjia.github.io/p5MobileWebExample-master/) on your phone's Chrome or Safari to try the examples
+* [p5.js web editor](http://alpha.editor.p5js.org/): Try your p5.js code here without having to run http-server (This is Alpha/Work in progress. So it might be buggy.)
