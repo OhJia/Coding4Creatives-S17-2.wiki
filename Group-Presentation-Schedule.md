@@ -5,9 +5,9 @@ Research and present (PPT optional) the following topic with your group.
 
 ## Schedule & topics
 
-* Week 7 (2/7): mobile & sensors
-* Week 8 (2/14): augmented reality & virtual reality
-* Week 9 (2/21): physical computing & wearables
+* Week 7: mobile & sensors
+* Week 8: augmented reality & virtual reality
+* Week 9: physical computing & wearables
 
 ## Groups
 * Group 1
