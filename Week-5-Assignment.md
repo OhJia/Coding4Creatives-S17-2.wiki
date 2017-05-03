@@ -9,7 +9,11 @@ Coding:
 
 ## Resources
 * [Using http-server]
-  * go to folder w/HTML/CSS/JS code in your terminal: `cd _drag_your_folder_here_`
+  * go to folder (with HTML/CSS/JS files) in terminal: `cd _drag_your_folder_here_`
+  * run server: `http-server`
+  * stop server: control + c (_not command + c_)
+  * restart server: `http-server`
+* Other terminal commands are at the end of [Week 1 slide](https://docs.google.com/presentation/d/1lc33-2b66xFgAQoRtpRSjNM80RR8YdKEFX5wXKjnN6M/edit#slide=id.g1d624abdea_1_5)
 * [p5.js references](http://p5js.org/reference/)
 * [p5.js set up example code](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_p5)
 * [p5.js mobile web examples](https://github.com/OhJia/p5MobileWebExample-master)
