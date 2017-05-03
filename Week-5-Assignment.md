@@ -8,7 +8,7 @@ Coding:
   * Save all of your files (HTML, CSS, JS) in a new folder, and drop the folder into [Google Drive](https://drive.google.com/drive/u/0/folders/0B7dGfgUMgFffc0VFOEZxYjloTFk). 
 
 ## Resources
-* [Using http-server]
+* Using http-server:
   * go to folder (with HTML/CSS/JS files) in terminal: `cd drag_your_folder_here`
   * run server: `http-server`
   * stop server: control + c (_not command + c_)
