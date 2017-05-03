@@ -16,6 +16,5 @@ Coding:
 * Other terminal commands are at the end of [Week 1 slide](https://docs.google.com/presentation/d/1lc33-2b66xFgAQoRtpRSjNM80RR8YdKEFX5wXKjnN6M/edit#slide=id.g1d624abdea_1_5)
 * [p5.js references](http://p5js.org/reference/)
 * [p5.js set up example code](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_p5)
-* [p5.js mobile web examples](https://github.com/OhJia/p5MobileWebExample-master)
-  * Go to (https://ohjia.github.io/p5MobileWebExample-master/) on your phone's Chrome or Safari to try the examples
+* [p5.js mobile web examples](https://github.com/OhJia/p5MobileWebExample-master): Go to https://ohjia.github.io/p5MobileWebExample-master/ on your phone's Chrome or Safari to try the examples
 * [p5.js web editor](http://alpha.editor.p5js.org/): Try your p5.js code here without having to run http-server (This is Alpha/Work in progress. So it might be buggy.)
