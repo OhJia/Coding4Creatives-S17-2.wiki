@@ -6,7 +6,8 @@ Complete the following p5 video tutorials
 Coding:
   * Update your bouncing ball sketch using the following concepts discussed in class / p5 video
     * functions, object, array
-* Brainstorm your [final project](https://github.com/OhJia/Coding4Creatives-S17/wiki/Final-project) idea. Present your idea (show visual sketches or mockups for your idea) next week in class. 
+
+Brainstorm your [final project](https://github.com/OhJia/Coding4Creatives-S17-2/wiki/Final-project) idea. Present your idea (show visual sketches or mockups for your idea) next week in class. 
 
 ## Resources
 
