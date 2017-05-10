@@ -20,3 +20,4 @@ Brainstorm your [final project](https://github.com/OhJia/Coding4Creatives-S17-2/
 * [Nature of code book](http://natureofcode.com/book/)
 * [Head tracker JS implementation](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_headtracker) | try in your web browser [here](https://ohjia.github.io/Coding4Creatives-S17/Example_headtracker) (Turn on your web cam)
 * [Face tracker JS implementation](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_facetrackr) | try in your web browser [here](https://ohjia.github.io/Coding4Creatives-S17/Example_facetrackr) (Turn on your web cam)
+* [More on arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
