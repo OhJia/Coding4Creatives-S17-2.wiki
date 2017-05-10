@@ -6,6 +6,7 @@ Complete the following p5 video tutorials
 Coding:
   * Update your bouncing ball sketch using the following concepts discussed in class / p5 video
     * functions, object, array
+  * Save all of your files (HTML, CSS, JS) in a new folder, and drop the folder into [Google Drive](https://drive.google.com/drive/u/0/folders/0B7dGfgUMgFffRU1RYkEyVXY3QVk). 
 
 Brainstorm your [final project](https://github.com/OhJia/Coding4Creatives-S17-2/wiki/Final-project) idea. Present your idea (show visual sketches or mockups for your idea) next week in class. 
 
