@@ -30,6 +30,29 @@ I will be adding to this list throughout the class. Let me know if you'd like to
   * [Anxiety box](http://anxietybox.com/) by Paul Ford
   * Not browser based: [Lexus trace your road](http://fakelove.tv/work/lexus-trace-your-road) by FakeLove, and [Paint with your feet](http://www.yesyesno.com/nike-collab-paint-with-your-feet/) for Nike by YesYesNo
 
+**Mobile/Sensors**
+  * [A list of sensors in the iPhone](https://www.quora.com/What-are-the-list-of-sensors-in-each-iPhone-iPad-version). These can all be used for creative applications. Ex: The accelerator can be used to track movement of the user when carrying their phone, more specifically activity sensing (jogging, walking, etc)
+  * Chat bots: how brands use bots inside messaging apps: http://adage.com/article/digital/brands-facebook-messenger-chat-bots/302057/
+  * [NFC](https://en.wikipedia.org/wiki/Near_field_communication)/iBeacon:  [Amazon grocery store](https://www.usatoday.com/story/tech/news/2016/12/05/amazon-go-supermarket-no-checkout-no-cashiers-artificial-intelligence-sensors/94991612/) that allow users to tap phone and go
+  * Create cool physical experiences with iBeacon using [Estimote](http://estimote.com/). 
+  * Other GPS based mobile games besides Pokemon Go: https://www.digitaltrends.com/gaming/best-location-based-gps-games/
+
+**Virtual Reality/Augmented Reality**
+VR
+  * How does VR work: https://www.youtube.com/watch?v=HBNH8tzsfVM
+  * Best VR at Sundance 0217: https://www.theverge.com/2017/1/26/14396976/best-vr-sundance-film-festival-2017 
+  * Chris Milk's VR app: https://with.in/
+  * Google VR examples/sample code for Cardboard: https://vr.chromeexperiments.com/
+  * WSJ's VR NASDAQ rollercoaster: http://graphics.wsj.com/3d-nasdaq/
+  * Tilt Brush: https://www.tiltbrush.com/
+AR
+  * how does AR work: http://computer.howstuffworks.com/augmented-reality.htm
+  * Mobile AR (Pokemon Go): http://www.pokemongo.com/
+  * Hololens: https://www.microsoft.com/en-us/hololens
+
+**Physical Computing/Wearables **
+
+
 ## Technical Resources
 **HTML/CSS**
 * [Khan Academy](https://www.khanacademy.org/computing/computer-programming/html-css)
