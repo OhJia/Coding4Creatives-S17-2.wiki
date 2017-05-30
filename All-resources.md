@@ -38,14 +38,12 @@ I will be adding to this list throughout the class. Let me know if you'd like to
   * Other GPS based mobile games besides Pokemon Go: https://www.digitaltrends.com/gaming/best-location-based-gps-games/
 
 **Virtual Reality/Augmented Reality**
-VR
   * How does VR work: https://www.youtube.com/watch?v=HBNH8tzsfVM
   * Best VR at Sundance 0217: https://www.theverge.com/2017/1/26/14396976/best-vr-sundance-film-festival-2017 
   * Chris Milk's VR app: https://with.in/
   * Google VR examples/sample code for Cardboard: https://vr.chromeexperiments.com/
   * WSJ's VR NASDAQ rollercoaster: http://graphics.wsj.com/3d-nasdaq/
   * Tilt Brush: https://www.tiltbrush.com/
-AR
   * how does AR work: http://computer.howstuffworks.com/augmented-reality.htm
   * Mobile AR (Pokemon Go): http://www.pokemongo.com/
   * Hololens: https://www.microsoft.com/en-us/hololens
